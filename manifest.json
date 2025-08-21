@@ -1,0 +1,16 @@
+{
+  "name": "Aplikasi Pengingat PWA",
+  "short_name": "Pengingat",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#007bff",
+  "description": "Aplikasi pengingat sederhana yang bisa diinstal di HP.",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
